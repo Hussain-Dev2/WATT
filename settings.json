@@ -1,0 +1,14 @@
+{ 
+  "font_family": "Segoe UI", 
+  "font_size": 52, 
+  "font_bold": true, 
+  "text_color": "#ffffff", 
+  "charging_color": "#00ff88", 
+  "discharging_color": "#ffaa00", 
+  "full_color": "#4488ff", 
+  "transparent_bg": true, 
+  "overlay_alpha": 0.92, 
+  "poll_interval": 2, 
+  "x": null, 
+  "y": null 
+} 
